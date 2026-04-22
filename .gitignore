@@ -1,0 +1,24 @@
+# Dependencies — never commit node_modules (it can be 200k+ files)
+# Re-created from package.json with "npm install"
+node_modules/
+*/node_modules/
+
+# Build outputs
+dist/
+build/
+
+# Environment variables — contain secrets, NEVER commit these
+.env
+*/.env
+
+# TypeScript compiled output
+*.js.map
+backend/dist/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Editor settings
+.vscode/settings.json
+.idea/
